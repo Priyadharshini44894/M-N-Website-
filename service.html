@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Services - Artistry</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221013",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+        <div class="flex flex-1 justify-center">
+            <div class="layout-content-container flex flex-col w-full max-w-[1200px] flex-1">
+                <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-10 py-3 dark:border-primary/30">
+                    <div class="flex items-center gap-4 text-gray-800 dark:text-white">
+                        <div class="size-4 text-primary">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-gray-100">Artistry</h2>
+                    </div>
+                    <nav class="hidden items-center gap-9 md:flex">
+                        <a class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="index.html">Home</a>
+                        <a class="text-sm font-medium leading-normal text-primary dark:text-primary" href="service.html">Services</a>
+                        <a class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="design.html">Gallery</a>
+                        <a class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="about.html">About Us</a>
+                        <a class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="contact.html">Contact</a>
+                    </nav>
+                    <a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]" href="booking.html">
+                        <span class="truncate">Book Now</span>
+                    </a>
+                </header>
+                <main class="px-4 py-8 sm:px-6 lg:px-8">
+                    <div class="@container">
+                        <div class="@[480px]:p-4">
+                            <div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 rounded-xl items-center justify-center p-4" data-alt="Intricate mehandi design on a pair of hands with a dark, artistic background." style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNbFHPBFy8Y6wx7syZ6diQsbaE1NtsoyYwc--2Oqq4_X4wulaVpZsHQA2wMff86BAMNksQOeorD4boQ_KY0ZNsJhxvRLYHsWufLLlGIlL-LvuO8U5D5z_nkZxVzrz65gzNFNx3qrkbcXAY87wRFBcVGZyPU5lwQsY193yHZetX6dAKHjYHQK3rZXk5k1StOc4yfnZTYQAcXTOCMIE1AW3ig17jEKa1-Mq8inv6HQulVabNWyU588_CfaPWO7-BZAq0STlzxiwEKQQ");'>
+                                <div class="flex flex-col gap-2 text-center">
+                                    <h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                        Our Artistry, Your Canvas
+                                    </h1>
+                                    <h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                                        Explore our Mehandi and Nail Art Services
+                                    </h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-10">
+                        <div class="flex border-b border-primary/20 dark:border-primary/30 px-4 gap-8">
+                            <a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-gray-900 dark:text-gray-50 pb-[13px] pt-4" href="payment.html">
+                                <p class="text-sm font-bold leading-normal tracking-[0.015em]">Mehandi Arts</p>
+                            </a>
+                            <a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-gray-500 dark:text-gray-400 pb-[13px] pt-4" href="payment.html">
+                                <p class="text-sm font-bold leading-normal tracking-[0.015em]">Nail Arts</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-6 p-4 pt-8">
+                        <div class="flex flex-col gap-3 pb-3 bg-white dark:bg-gray-800/20 rounded-xl p-4 transition-shadow hover:shadow-lg">
+                            <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="Close-up of a bride's hands with elaborate and traditional mehandi patterns." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBblL04jWAA9YOkLz6b-3RNvib_u5uKMU5XQFrgQo7AJzVwdfuq3MOMRtbokIB_wH4KNLYxFLuA4j2BwinNMsWxGjVtvHDVZclFGM6U2uThmeb1y0f6G2_xXxmq7O82r5-0ugnBaDgmpoxDxX-tXZQ7N2_FSmvyw-PIPDNe-aHqGwN3qt8bkRWzfsr4m3yVg7gglwOO4o9vtplDP2TAwCRn1UQ-10iAx-SAukhZczcQnTn5fwYUfIGSKpx1Kw2_s44iiThqhSB5k4s");'></div>
+                            <div>
+                                <p class="text-base font-bold leading-normal text-gray-900 dark:text-gray-100">Bridal Mehandi</p>
+                                <p class="text-sm font-normal leading-normal text-gray-600 dark:text-gray-400 mt-1">Intricate, traditional designs for your special day.</p>
+                                <p class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300 mt-2">From ₹1600</p>
+                            </div>
+                            <a class="mt-2 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/10 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30" href="payment.html">
+                                <span class="truncate">Book Now</span>
+                            </a>
+                        </div>
+                        <div class="flex flex-col gap-3 pb-3 bg-white dark:bg-gray-800/20 rounded-xl p-4 transition-shadow hover:shadow-lg">
+                            <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A hand showcasing a bold, flowing Arabic mehandi design on the back." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBn0cLyX3eqyUrx7nandwUrE4cwmeaqStSTHEnJ6J0DGuVFbFMih5v2ATjK2hu7k1bh8cOVUs-pMo2nt6jQrMOrQUGB2duB7bqtVB-DfioPOoaVgEBlWiOublJ_7lBCLEpsk1hUnePcQjDUqvu-ZYmlUC5lzqlpUmLgJPcHLKYCWTJpzb2w_wcrMDOBGH5-Yqoa8PIrZSoDJgiCNt4vkGJIY-O41yxfq0N4YTTO6daW6z-9A45AU0iG5GU3ThlGbAbf-uT_h617LU");'></div>
+                            <div>
+                                <p class="text-base font-bold leading-normal text-gray-900 dark:text-gray-100">Arabic Designs</p>
+                                <p class="text-sm font-normal leading-normal text-gray-600 dark:text-gray-400 mt-1">Bold, flowing patterns, perfect for any occasion.</p>
+                                <p class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300 mt-2">From ₹600</p>
+                            </div>
+                            <a class="mt-2 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/10 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30" href="payment.html">
+                                <span class="truncate"><a href="payment.html"></a></span>
+                            </a>
+                        </div>
+                        <div class="flex flex-col gap-3 pb-3 bg-white dark:bg-gray-800/20 rounded-xl p-4 transition-shadow hover:shadow-lg">
+                            <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A mehandi design that blends Indian motifs with Arabic style on a forearm." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_hTa54w3bQLLTnduoH9Zrac_pDndmFOFXwBLQX0gl4wIhV9AO5VPzuDe1RZjX3obcyLnFRvOGEt4__SObZNRlklOU_Zh1d-WthaWtIae-mOOOFmNKJSg4bA5hSHE78UVyieCvc8pgTERNyk6tekpJpy0esVzA6cjhc0etq3VaLlSMsyCXx_rqBZl-tvLhFGsSeVvjKP5jTAcRdj1i1_c4VW_qdb_kRZx0mIKsw9a4W1-8ZQKNAzj0qBHtamP85Mz5DtAiveJsko4");'></div>
+                            <div>
+                                <p class="text-base font-bold leading-normal text-gray-900 dark:text-gray-100">Indo-Arabic Fusion</p>
+                                <p class="text-sm font-normal leading-normal text-gray-600 dark:text-gray-400 mt-1">A beautiful blend of detailed and spaced-out art.</p>
+                                <p class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300 mt-2">From ₹900</p>
+                            </div>
+                            <a class="mt-2 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/10 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30" href="payment.html">
+                                <span class="truncate">Book Now</span>
+                            </a>
+                        </div>
+                        <div class="flex flex-col gap-3 pb-3 bg-white dark:bg-gray-800/20 rounded-xl p-4 transition-shadow hover:shadow-lg">
+                            <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="A simple, elegant mehandi design on the fingers of a hand." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAofI-4G3SVLVUj_vYGtNgfzn62wdSe-LRK6QDr1OkD-ujxCa7D5Y4_F_7Fi2AkjVH-denjXfDdtw3DxPz_SsFyLudKdqdW1WXdoby3Vwq7iLlxkB-VmiEby6L5bleXL4SSEwZsfNsleWknFJ_r_LYN_W2qO5wbe0nM4G_ktVZ6nxaQwaz1XER8CFuTpCvegp7OjC32HBdY4VJusarBY7b6AUfGp9vg7UH6mpc1VUjM2vwXqIO_KWZ-jw_wcrg6PL2tprawTH71o5o");'></div>
+                            <div>
+                                <p class="text-base font-bold leading-normal text-gray-900 dark:text-gray-100">Minimalist Designs</p>
+                                <p class="text-sm font-normal leading-normal text-gray-600 dark:text-gray-400 mt-1">Simple, elegant designs for a modern look.</p>
+                                <p class="text-sm font-medium leading-normal text-gray-700 dark:text-gray-300 mt-2">From ₹600</p>
+                            </div>
+                            <a class="mt-2 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/10 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30" href="payment.html">
+                                <span class="truncate">Book Now</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="mt-12">
+                        <h2 class="text-gray-900 dark:text-gray-100 text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Exclusive Packages & Deals</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 p-4">
+                            <div class="flex flex-col md:flex-row items-center gap-6 bg-white dark:bg-gray-800/20 rounded-xl p-6 transition-shadow hover:shadow-lg">
+                                <div class="w-full md:w-1/3 h-48 md:h-full bg-center bg-no-repeat bg-cover rounded-lg" data-alt="A bride holding a bouquet, showcasing both her mehandi and nail art." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlln-j1DmXp8Yu3WpFZltoGaUf5abaAQg8oScCcTBaObgnhhjUPg-sl1SIDHVt7v-12etRGgTNLlK9TRmYXjEIkZDGJSBvCLbc4fV2vKdzlwrswdo-eWv6aPLGPewnhOa6xB0wfAwTaoMxxv0VnFXpQvrnNIh2uPs2FfUmcl4kcYCJG_S1I3nzQ4eIWBLts1yoqTjRU4gDydlZXBGb3pyMHskVP2b96IM8vny4Qxp4itwplipKxQCfYbG8jUOOgoDFtGgsEyd7QnA');"></div>
+                                <div class="flex-1">
+                                    <h3 class="text-lg font-bold text-gray-900 dark:text-gray-100">Bridal Bliss Package</h3>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Complete bridal mehandi for hands and feet, plus a luxurious gel manicure. The perfect package for your big day.</p>
+                                    <p class="text-lg font-semibold text-primary mt-3">₹25000 <span class="text-sm text-gray-500 line-through">₹48000</span></p>
+                                    <a class="mt-4 w-full md:w-auto flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]" href="payment.html">
+                                        <span class="truncate">Book This Package</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="flex flex-col md:flex-row items-center gap-6 bg-white dark:bg-gray-800/20 rounded-xl p-6 transition-shadow hover:shadow-lg">
+                                <div class="w-full md:w-1/3 h-48 md:h-full bg-center bg-no-repeat bg-cover rounded-lg" data-alt="Friends showing off their mehandi and nail art at a party." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDdh8R1jkzuT_y1mRoWuqTQW1j4ZrsQNQmEsR2y346btWBeVx15rq1biVr3eBJhzMriP9gjyQ1I1URg8iTRhv_qFe7CMnOErCDBMmNIZ8-PoJ8zLUjazJvjXdx-VSEwHxw4zd_6e8-snBOQNPfp51a3R5PWu_hpebJId24g4NAZ_8EBe8jjrQz7zCXGCbRACQ-jgZjOtc59_RqsbqjisP0gPAG70IkWVqZlx8ZMgECcvL7x_OkHmLCZDgnqW7myqDWT368055KvHjs');"></div>
+                                <div class="flex-1">
+                                    <h3 class="text-lg font-bold text-gray-900 dark:text-gray-100">Party Ready Duo</h3>
+                                    <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Get ready for any event with an elegant Arabic mehandi design and a classic manicure with your choice of polish.</p>
+                                    <p class="text-lg font-semibold text-primary mt-3">₹1600 <span class="text-sm text-gray-500 line-through">₹3900</span></p>
+                                    <a class="mt-4 w-full md:w-auto flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]" href="payment.html">
+                                        <span class="truncate">Book This Package</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-16 mb-8 px-4 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-100">Ready to Express Yourself?</h3>
+                        <p class="mt-2 text-gray-600 dark:text-gray-400">Visit our gallery for more inspiration or contact us for a custom quote.</p>
+                        <div class="mt-6 flex justify-center gap-4">
+                            <a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary/10 text-primary text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30" href="payment.html">
+                                <span class="truncate"><a href="design.html">View Gallery</a></span>
+                            </a>
+                            <a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]" href="payment.html">
+                                <span class="truncate">Get a Quote</span>
+                            </a>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+    <a class="fixed bottom-6 right-6 flex h-16 w-16 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white shadow-lg z-50" href="payment.html">
+        <span class="material-symbols-outlined text-3xl" data-icon="calendar_month">calendar_month</span>
+        <span class="sr-only">Book an Appointment</span>
+    </a>
+</div>
+</body>
+</html>

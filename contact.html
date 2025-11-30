@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>  
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact Us - Artistry</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221013",
+                        "foreground-light": "#1b0d10",
+                        "foreground-dark": "#f8f6f6",
+                        "subtle-light": "#9a4c59",
+                        "subtle-dark": "#b08f95",
+                        "element-light": "#f3e7e9",
+                        "element-dark": "#3a2529"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-foreground-light dark:text-foreground-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+    <header class="sticky top-0 z-10 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-16 items-center justify-between border-b border-element-light dark:border-element-dark">
+                <div class="flex items-center gap-4">
+                    <div class="text-primary size-6">
+                        <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-xl font-bold">Artistry</h2>
+                </div>
+                <nav class="hidden md:flex items-center gap-9">
+                    <a class="text-sm font-medium hover:text-primary" href="index.html">Home</a>
+                    <a class="text-sm font-medium hover:text-primary" href="service.html">Services</a>
+                    <a class="text-sm font-medium hover:text-primary" href="index.html">Portfolio</a>
+                    <a class="text-sm font-medium hover:text-primary" href="about.html">About</a>
+                    <a class="text-sm font-medium text-primary" href="contact.html">Contact Us</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <a class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide shadow-sm hover:opacity-90 transition-opacity" href="design.html">
+                        <span class="truncate">Book Now</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-grow">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+            <div class="mb-12 text-center">
+                <h1 class="text-4xl md:text-5xl font-black leading-tight tracking-tighter">Get in Touch</h1>
+                <p class="mt-4 max-w-2xl mx-auto text-subtle-light dark:text-subtle-dark text-lg font-normal leading-normal">We'd love to hear from you! Reach out for bookings, inquiries, or collaborations.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+                <div class="flex flex-col gap-10">
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center gap-4 p-4 rounded-lg bg-element-light/50 dark:bg-element-dark/50 min-h-[72px]">
+                            <div class="text-foreground-light dark:text-foreground-dark flex items-center justify-center rounded-lg bg-element-light dark:bg-element-dark shrink-0 size-12">
+                                <span class="material-symbols-outlined">location_on</span>
+                            </div>
+                            <div class="flex flex-col justify-center">
+                                <p class="text-base font-medium leading-normal">Our Studio</p>
+                                <p class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal">123 Artistry Lane, Creativity City, 11001</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-lg bg-element-light/50 dark:bg-element-dark/50 min-h-[72px]">
+                            <div class="text-foreground-light dark:text-foreground-dark flex items-center justify-center rounded-lg bg-element-light dark:bg-element-dark shrink-0 size-12">
+                                <span class="material-symbols-outlined">call</span>
+                            </div>
+                            <div class="flex flex-col justify-center">
+                                <p class="text-base font-medium leading-normal">Phone</p>
+                                <p class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal">+91 8797625341</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-lg bg-element-light/50 dark:bg-element-dark/50 min-h-[72px]">
+                            <div class="text-foreground-light dark:text-foreground-dark flex items-center justify-center rounded-lg bg-element-light dark:bg-element-dark shrink-0 size-12">
+                                <span class="material-symbols-outlined">mail</span>
+                            </div>
+                            <div class="flex flex-col justify-center">
+                                <p class="text-base font-medium leading-normal">Email</p>
+                                <p class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal">hello@artistry.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-xl font-bold mb-4">Opening Hours</h3>
+                            <ul class="space-y-2 text-subtle-light dark:text-subtle-dark text-sm">
+                                <li class="flex justify-between"><span>Monday - Friday</span> <span>10am - 7pm</span></li>
+                                <li class="flex justify-between"><span>Saturday</span> <span>9am - 8pm</span></li>
+                                <li class="flex justify-between"><span>Sunday</span> <span>Closed</span></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-4">Follow Our Art</h3>
+                            <div class="flex items-center gap-4">
+                                <a class="text-subtle-light dark:text-subtle-dark hover:text-primary transition-colors" data-alt="Instagram Profile" href="#">
+                                    <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                                </a>
+                                <a class="text-subtle-light dark:text-subtle-dark hover:text-primary transition-colors" data-alt="Facebook Profile" href="#">
+                                    <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                                </a>
+                                <a class="text-subtle-light dark:text-subtle-dark hover:text-primary transition-colors" data-alt="Pinterest Profile" href="#">
+                                    <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M21.2 15.4c.1-1.3-1.6-3-1.6-3s-.2-1.3-.2-2.1c0-1.7 1-3.2 2.7-3.2 1.5 0 2.2 1.1 2.2 2.5 0 2.7-1.7 6.1-4.2 6.1-1.4 0-2.5-.9-2.5-2.2 0-1.3.8-2.6 1.3-3.4.3-.5.3-1 .2-1.5-.2-.5-.6-1-.9-1.3-.4-.5-1-.6-1.5-.5-2.3.4-3.5 2.5-3.5 4.8 0 2.2 1.4 4.3 4.2 4.3 3.3 0 5.1-2.9 5.1-5.7z"></path><path d="M12.5 13.3c0-2 .8-5.3 5.4-5.3.6 0 1.2.3 1.2 1 0 1-1.3 3.4-1.3 3.4s-1.4 5.3-4.3 5.3c-3.1 0-4.6-3.9-4.6-6.6 0-2.1 1.1-3.7 2.7-3.7 1.3 0 2 .9 2 2.2z"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="aspect-video w-full overflow-hidden rounded-xl">
+                        <img class="h-full w-full object-cover" data-alt="Map showing the location of the business studio in a city." data-location="Creativity City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-djqKXJxlv0yZT0X-Jf6MpRCN6f2-JD3Qp7_HaY3-7CrziwbaqrizfSEsaCblSwL-6k3-hchmDHHr4bfH7DMq-r_WMhHNopK53p-cyjKPvquJz_X4x76w_qcakAjryLnB_1d8bAYxMuQik1oh34cw6WvM3ZPwwyrcYRn9GqP0xjuMz_9QXkNaj3NWIDBOacutu9pVfFlISbYBqWsd0yRONdHqfiWhDCjLMpes5zvu_l-wYvAuW8pnbcZtMokhbNxsiXWsRI8Mrx4"/>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-10">
+                    <div class="rounded-xl border border-element-light dark:border-element-dark p-6 md:p-8 bg-background-light dark:bg-background-dark">
+                        <h3 class="text-2xl font-bold mb-6">Send Us a Message</h3>
+                        <form action="#" class="space-y-6" method="POST">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium mb-2" for="name">Full Name</label>
+                                    <input class="block w-full rounded-lg border-element-light dark:border-element-dark bg-element-light/50 dark:bg-element-dark/50 focus:border-primary focus:ring-primary text-sm" id="name" name="name" required="" type="text"/>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium mb-2" for="email">Email Address</label>
+                                    <input class="block w-full rounded-lg border-element-light dark:border-element-dark bg-element-light/50 dark:bg-element-dark/50 focus:border-primary focus:ring-primary text-sm" id="email" name="email" required="" type="email"/>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2" for="service">Service of Interest</label>
+                                <select class="block w-full rounded-lg border-element-light dark:border-element-dark bg-element-light/50 dark:bg-element-dark/50 focus:border-primary focus:ring-primary text-sm" id="service" name="service">
+                                    <option>Bridal Mehndi</option>
+                                    <option>Nail Art</option>
+                                    <option>Party Henna</option>
+                                    <option>General Inquiry</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2" for="message">Message</label>
+                                <textarea class="block w-full rounded-lg border-element-light dark:border-element-dark bg-element-light/50 dark:bg-element-dark/50 focus:border-primary focus:ring-primary text-sm" id="message" name="message" required="" rows="4"></textarea>
+                            </div>
+                            <div>
+                                <button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-sm font-bold text-white bg-primary hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-opacity" type="submit">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6">Frequently Asked Questions</h3>
+                        <div class="space-y-4">
+                            <details class="group rounded-lg bg-element-light/50 dark:bg-element-dark/50 p-4" open="">
+                                <summary class="flex cursor-pointer items-center justify-between font-medium">
+                                    How do I book an appointment?
+                                    <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                                </summary>
+                                <p class="text-subtle-light dark:text-subtle-dark text-sm leading-relaxed mt-3">You can book an appointment by filling out the contact form on this page, calling us directly, or by clicking the "Book Now" button in the navigation bar. We recommend booking at least 2 weeks in advance, especially for bridal services.</p>
+                            </details>
+                            <details class="group rounded-lg bg-element-light/50 dark:bg-element-dark/50 p-4">
+                                <summary class="flex cursor-pointer items-center justify-between font-medium">
+                                    What kind of henna do you use?
+                                    <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                                </summary>
+                                <p class="text-subtle-light dark:text-subtle-dark text-sm leading-relaxed mt-3">We use 100% natural, organic henna powder mixed with essential oils like eucalyptus and lavender. Our paste is free from harmful chemicals and PPD, ensuring a beautiful, dark stain that is safe for all skin types.</p>
+                            </details>
+                            <details class="group rounded-lg bg-element-light/50 dark:bg-element-dark/50 p-4">
+                                <summary class="flex cursor-pointer items-center justify-between font-medium">
+                                    How long does the nail art last?
+                                    <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                                </summary>
+                                <p class="text-subtle-light dark:text-subtle-dark text-sm leading-relaxed mt-3">With proper care, our gel nail art can last up to 3-4 weeks without chipping. We use high-quality products and techniques to ensure longevity. We also provide aftercare instructions to help you maintain your beautiful nails.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-element-light/50 dark:bg-element-dark/50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-sm text-subtle-light dark:text-subtle-dark">© 2024 Artistry. All Rights Reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a class="text-sm font-medium hover:text-primary" href="#">Terms of Service</a>
+                    <a class="text-sm font-medium hover:text-primary" href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

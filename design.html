@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Artistry</title>
+<style>
+  /* Reset & base */
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,system-ui,Arial,sans-serif;background:#fff0f2;color:#222;line-height:1.3}
+  .container{max-width:1200px;margin:0 auto;padding:16px}
+
+  /* Header */
+  header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+  header h1{color:#fff;background:#c10020;padding:8px 14px;border-radius:8px;font-family:Georgia,serif}
+  nav{display:flex;gap:8px}
+  .nav-btn{background:#d6336c;color:#fff;border:none;padding:8px 14px;border-radius:8px;cursor:pointer}
+  .nav-btn.active{background:#ff3366;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+
+  /* Subcategories */
+  #subcategories{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+  .sub-btn{background:#fff0f2;color:#c10020;border:1px solid #c10020;padding:8px 12px;border-radius:8px;cursor:pointer}
+  .sub-btn.active{background:#c10020;color:#fff}
+
+  /* Gallery grid */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;padding-bottom:40px}
+  .card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;padding-bottom:12px;display:none}
+  .card img{width:100%;height:160px;object-fit:cover;display:block}
+  .card h3{color:#c10020;margin:10px 0 6px;font-size:16px}
+  .card p{margin-bottom:8px;font-weight:700}
+  .card button{background:#d6336c;color:#fff;border:none;padding:8px 12px;border-radius:8px;cursor:pointer;width:78%}
+
+  /* Small notes */
+  .note{font-size:14px;color:#666;margin:8px 0 18px;text-align:center}
+
+  /* Responsive tweaks */
+  @media (max-width:520px){
+    .card img{height:140px}
+    header{flex-direction:column;gap:8px;align-items:flex-start}
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Artistry</h1>
+      <nav>
+        <button class="nav-btn active" data-category="simple">Simple</button>
+        <button class="nav-btn" data-category="custom">Customization</button>
+      </nav>
+    </header>
+
+    <div id="subcategories">
+      <button class="sub-btn active" data-sub="wedding">Wedding</button>
+      <button class="sub-btn" data-sub="babyshower">Baby Shower</button>
+      <button class="sub-btn" data-sub="engagement">Engagement</button>
+    </div>
+
+    <div class="note">Click a category and subcategory to view only those images. Tap "Book Now" to go to the payment page.</div>
+
+    <div class="gallery" id="gallery">
+
+      <!-- =========== SIMPLE — Wedding — Mehandi (marriage1..10) =========== -->
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="Images/simple 1.jpg" alt="Mehandi marriage1">
+        <h3>Mehandi</h3><p>Rate: ₹1300</p>
+        <button onclick="bookNow('Mehandi','₹1300')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="Images/bridal1.jpg" alt="Mehandi marriage2">
+        <h3>Mehandi</h3><p>Rate: ₹1500</p>
+        <button onclick="bookNow('Mehandi','₹1500')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="Images/bridal2.jpg" alt="Mehandi marriage3">
+        <h3>Mehandi</h3><p>Rate: ₹1800</p>
+        <button onclick="bookNow('Mehandi','₹1800')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/simple4.jpg" alt="Mehandi marriage4">
+        <h3>Mehandi</h3><p>Rate: ₹600</p>
+        <button onclick="bookNow('Mehandi','₹600')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/bridal11.jpg" alt="Mehandi marriage5">
+        <h3>Mehandi</h3><p>Rate: ₹1500</p>
+        <button onclick="bookNow('Mehandi','₹1500')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="Images/bridal12.jpg" alt="Mehandi marriage6">
+        <h3>Mehandi</h3><p>Rate: ₹1500</p>
+        <button onclick="bookNow('Mehandi','₹1500')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="Images/bridal3.jpg" alt="Mehandi marriage7">
+        <h3>Mehandi</h3><p>Rate: ₹2000</p>
+        <button onclick="bookNow('Mehandi','₹2000')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="Images/bridal4.jpg" alt="Mehandi marriage8">
+        <h3>Mehandi</h3><p>Rate: ₹1000</p>
+        <button onclick="bookNow('Mehandi','₹1000')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="Images/bridal5.jpg" alt="Mehandi marriage9">
+        <h3>Mehandi</h3><p>Rate: ₹1400</p>
+        <button onclick="bookNow('Mehandi','₹1400')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="Images/bridal6.jpg" alt="Mehandi marriage10">
+        <h3>Mehandi</h3><p>Rate: ₹1900</p>
+        <button onclick="bookNow('Mehandi','₹1900')">Book Now</button>
+      </div>
+
+      <!-- =========== SIMPLE — Wedding — Nail (nail1..10) =========== -->
+      <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/nails/nail1.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹760</p>
+        <button onclick="bookNow('Nail','₹760')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/nails/nail2.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹950</p>
+        <button onclick="bookNow('Nail','₹950')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/nails/nail3.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹1100</p>
+        <button onclick="bookNow('Nail','₹1100')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/nails/nail4.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹1300</p>
+        <button onclick="bookNow('Nail','₹1300')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/nails/nail5.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹1800</p>
+        <button onclick="bookNow('Nail','₹1800')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/nails/nail6.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹2500</p>
+        <button onclick="bookNow('Nail','₹2500')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/nails/nail12.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹2500</p>
+        <button onclick="bookNow('Nail','₹2500')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/nails/nail8.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹1800</p>
+        <button onclick="bookNow('Nail','₹1800')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/nails/nail9.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹2500</p>
+        <button onclick="bookNow('Nail','₹2500')">Book Now</button>
+      </div>
+      <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/nails/nail10.jpg" alt="Nails">
+        <h3>Nail</h3><p>Rate: ₹2800</p>
+        <button onclick="bookNow('Nail','₹2800')">Book Now</button>
+      </div>
+       <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/nails/wed6.jpg" alt="Nails">
+        <h3>Nail</h3><p>Rate: ₹1800</p>
+        <button onclick="bookNow('Nail','₹1800')">Book Now</button>
+      </div>
+       <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/nails/wed3.jpg" alt="Nails">
+        <h3>Nail</h3><p>Rate: ₹2100</p>
+        <button onclick="bookNow('Nail','₹2100')">Book Now</button>
+      </div>
+       <div class="card" data-category="simple" data-sub="wedding">
+        <img src="./Images/nails/wed5.jpg" alt="Nails">
+        <h3>Nail</h3><p>Rate: ₹1600</p>
+        <button onclick="bookNow('Nail','₹1600')">Book Now</button>
+      </div>
+            <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/custom/bb2.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹760</p>
+        <button onclick="bookNow('Nail','₹760')">Book Now</button>
+      </div>
+            <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/custom/bab3.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹760</p>
+        <button onclick="bookNow('Nail','₹760')">Book Now</button>
+      </div>
+            <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/custom/bab2.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹760</p>
+        <button onclick="bookNow('Nail','₹760')">Book Now</button>
+      </div>
+            <div class="card" data-category="simple" data-sub="simple">
+        <img src="./Images/custom/bab1.jpg" alt="Nail">
+        <h3>Nail</h3><p>Rate: ₹760</p>
+        <button onclick="bookNow('Nail','₹760')">Book Now</button>
+      </div>
+
+      <!-- =========== SIMPLE — Baby Shower — Mehandi (baby1..10) =========== -->
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/babyshower/b1.jpg" alt="Mehandi baby1"><h3>Mehandi</h3><p>Rate: ₹1800</p><button onclick="bookNow('Mehandi','₹1800')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/babyshower/b2.jpg" alt="Mehandi baby2"><h3>Mehandi</h3><p>Rate: ₹2700</p><button onclick="bookNow('Mehandi','₹2700')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/babyshower/b3.jpg" alt="Mehandi baby3"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/babyshower/b4.jpg" alt="Mehandi baby4"><h3>Mehandi</h3><p>Rate: ₹2700</p><button onclick="bookNow('Mehandi','₹2700')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/simplebb1.jpg" alt="Mehandi baby5"><h3>Mehandi</h3><p>Rate: ₹1500</p><button onclick="bookNow('Mehandi','₹1500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/simplebb6.jpg" alt="Mehandi baby6"><h3>Mehandi</h3><p>Rate: ₹1200</p><button onclick="bookNow('Mehandi','₹1200')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/simplebb3.jpg" alt="Mehandi baby7"><h3>Mehandi</h3><p>Rate: ₹1000</p><button onclick="bookNow('Mehandi','₹1000')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/simplebb4.jpg" alt="Mehandi baby8"><h3>Mehandi</h3><p>Rate: ₹700</p><button onclick="bookNow('Mehandi','₹700')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/simplebb5.jpg" alt="Mehandi baby9"><h3>Mehandi</h3><p>Rate: ₹800</p><button onclick="bookNow('Mehandi','₹800')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="./Images/custom1.jpg" alt="Mehandi baby10"><h3>Mehandi</h3><p>Rate: ₹3100</p><button onclick="bookNow('Mehandi','₹3100')">Book Now</button></div>
+      <!-- Simple Baby Shower Nails (babynail1..10) -->
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail1.jpg" alt="Nail babynail1"><h3>Nail</h3><p>Rate: ₹1500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail11.jpg" alt="Nail babynail2"><h3>Nail</h3><p>Rate: ₹1200</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail2.jpg" alt="Nail babynail3"><h3>Nail</h3><p>Rate: 980</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail4.jpg" alt="Nail babynail4"><h3>Nail</h3><p>Rate: ₹1600</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail6.jpg" alt="Nail babynail5"><h3>Nail</h3><p>Rate: ₹1100</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail3.jpg" alt="Nail babynail6"><h3>Nail</h3><p>Rate: ₹2500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail8.jpg" alt="Nail babynail7"><h3>Nail</h3><p>Rate: ₹2100</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail5.jpg" alt="Nail babynail8"><h3>Nail</h3><p>Rate: ₹1500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail9.jpg" alt="Nail babynail9"><h3>Nail</h3><p>Rate: ₹1100</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="babyshower"><img src="Images/nails/nail10.jpg" alt="Nail babynail10"><h3>Nail</h3><p>Rate: ₹1600</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+
+      <!-- =========== SIMPLE — Engagement — Mehandi (eng1..10) =========== -->
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/enage7.jpg" alt="Mehandi eng1"><h3>Mehandi</h3><p>Rate: ₹1500</p><button onclick="bookNow('Mehandi','₹1500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/enage10.jpg" alt="Mehandi eng2"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/engage1.jpg" alt="Mehandi eng3"><h3>Mehandi</h3><p>Rate: ₹1700</p><button onclick="bookNow('Mehandi','₹1700')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/engage2.jpg" alt="Mehandi eng4"><h3>Mehandi</h3><p>Rate: ₹1500</p><button onclick="bookNow('Mehandi','₹1500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/engage3.jpg" alt="Mehandi eng5"><h3>Mehandi</h3><p>Rate: ₹1800</p><button onclick="bookNow('Mehandi','₹1800')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/engage4.jpg" alt="Mehandi eng6"><h3>Mehandi</h3><p>Rate: ₹1900</p><button onclick="bookNow('Mehandi','₹1900')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/engage8.jpg" alt="Mehandi eng7"><h3>Mehandi</h3><p>Rate: ₹2400</p><button onclick="bookNow('Mehandi','₹2400')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/engage9.jpg" alt="Mehandi eng8"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/engagement1.jpg" alt="Mehandi eng9"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/marriage1.jpg" alt="Mehandi eng10"><h3>Mehandi</h3><p>Rate: ₹3000</p><button onclick="bookNow('Mehandi','₹3000')">Book Now</button></div>
+
+      <!-- Simple Engagement Nails (engnail1..10) -->
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wed7.jpg" alt="Nail engnail1"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wd8.jpg" alt="Nail engnail2"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wed1.jpg" alt="Nail engnail3"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wed2.jpg" alt="Nail engnail4"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wed3.jpg" alt="Nail engnail5"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wd8.jpg" alt="Nail engnail6"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wed8.jpg" alt="Nail engnail7"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wed9.jpg" alt="Nail engnail8"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wed10.jpg" alt="Nail engnail9"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+      <div class="card" data-category="simple" data-sub="engagement"><img src="./Images/nails/wed11.jpg" alt="Nail engnail10"><h3>Nail</h3><p>Rate: ₹500</p><button onclick="bookNow('Nail','₹500')">Book Now</button></div>
+
+      <!-- =========== CUSTOMIZATION — Wedding Mehandi (customw1..customw25) =========== -->
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal1.jpg" alt="Mehandi customw1"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal2.jpg" alt="Mehandi customw2"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal3.jpg" alt="Mehandi customw3"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal4.jpg" alt="Mehandi customw4"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal5.jpg" alt="Mehandi customw5"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal6.jpg" alt="Mehandi customw6"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal11.jpg" alt="Mehandi customw7"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom1.jpg" alt="Mehandi customw8"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/engagement1.jpg" alt="Mehandi customw9"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom3.jpg" alt="Mehandi customw10"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/enage7.jpg" alt="Mehandi customw11"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/engage9.jpg" alt="Mehandi customw12"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom1.jpg" alt="Mehandi customw13"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom2.jpg" alt="Mehandi customw14"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom3.jpg" alt="Mehandi customw15"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal1.jpg" alt="Mehandi customw16"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/bridal2.jpg" alt="Mehandi customw17"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/marriage1.jpg" alt="Mehandi customw18"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/marriage2.jpg" alt="Mehandi customw19"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/marriage3.jpg" alt="Mehandi customw20"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/marriage4.jpg" alt="Mehandi customw21"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/marriage7.jpg" alt="Mehandi customw22"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/marriage6.jpg" alt="Mehandi customw23"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/marriage8.jpg" alt="Mehandi customw24"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/marriage9.jpg" alt="Mehandi customw25"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+
+      <!-- Custom Wedding Nails (customwn1..customwn25) -->
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom/cus10.jpg" alt="Nail customwn1"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom/cus6.jpg" alt="Nail customwn2"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom/cus7.jpg" alt="Nail customwn3"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom/cus8.jpg" alt="Nail customwn4"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom/cus9.jpg" alt="Nail customwn5"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="./Images/custom/cuswed1.jpg" alt="Nail customwn6"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/custom/cuswed2.jpg" alt="Nail customwn7"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/custom/cuswed3.jpg" alt="Nail customwn8"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/custom/cuswed4.jpg" alt="Nail customwn9"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/custom/cuswed6.jpg" alt="Nail customwn10"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/custom/cuswed5.jpg" alt="Nail customwn11"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/custom/enhh1.jpg" alt="Nail customwn12"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/nails/nail3.jpg" alt="Nail customwn13"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/nails/nail1.jpg" alt="Nail customwn14"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/nails/nail10.jpg" alt="Nail customwn15"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/nails/nail11.jpg" alt="Nail customwn16"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="wedding"><img src="Images/nails/nail2.jpg" alt="Nail customwn17"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+
+      <!-- Custom Baby Shower Mehandi (customb1..customb25) & Nails custombn1..25 -->
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/b1.jpg" alt="Mehandi customb1"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/b2.jpg" alt="Mehandi customb2"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/b3.jpg" alt="Mehandi customb3"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/engage9.jpg" alt="Mehandi customb4"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb5.jpg" alt="Mehandi customb5"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb6.jpg" alt="Mehandi customb6"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb7.jpg" alt="Mehandi customb7"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb8.jpg" alt="Mehandi customb8"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb10.jpg" alt="Mehandi customb10"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb11.jpg" alt="Mehandi customb11"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb12.jpg" alt="Mehandi customb12"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb13.jpg" alt="Mehandi customb13"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb14.jpg" alt="Mehandi customb14"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb15.jpg" alt="Mehandi customb15"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb16.jpg" alt="Mehandi customb16"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb17.jpg" alt="Mehandi customb17"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb18.jpg" alt="Mehandi customb18"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb19.jpg" alt="Mehandi customb19"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb20.jpg" alt="Mehandi customb20"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb21.jpg" alt="Mehandi customb21"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb22.jpg" alt="Mehandi customb22"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb23.jpg" alt="Mehandi customb23"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb24.jpg" alt="Mehandi customb24"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/babyshower/bb25.jpg" alt="Mehandi customb25"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+
+      <!-- Custom Baby Shower Nails custombn1..25 -->
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/bab1.jpg" alt="Nail custombn1"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/bab2.jpg" alt="Nail custombn2"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/bab3.jpg" alt="Nail custombn3"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/bb2.jpg" alt="Nail custombn4"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/bb3.jpg" alt="Nail custombn5"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/bb5.jpg" alt="Nail custombn6"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cus6.jpg" alt="Nail custombn7"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cus7.jpg" alt="Nail custombn8"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cus8.jpg" alt="Nail custombn9"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cus9.jpg" alt="Nail custombn10"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cus10.jpg" alt="Nail custombn11"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cuswed1.jpg" alt="Nail custombn12"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cuswed2.jpg" alt="Nail custombn13"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cuswed3.jpg" alt="Nail custombn14"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cuswed4.jpg" alt="Nail custombn15"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cuswed5.jpg" alt="Nail custombn16"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/cuswed6.jpg" alt="Nail custombn17"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/en1.jpg" alt="Nail custombn18"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/en2.jpg" alt="Nail custombn19"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/enh1.jpg" alt="Nail custombn20"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/enh2.jpg" alt="Nail custombn21"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/enh3.jpg" alt="Nail custombn22"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/enh4.jpg" alt="Nail custombn23"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/en5.jpg" alt="Nail custombn24"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="babyshower"><img src="Images/custom/en6.jpg" alt="Nail custombn25"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <!-- Custom Engagement Mehandi (custome1..custome25) -->
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/enage7.jpg" alt="Mehandi custome1"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/enage10.jpg" alt="Mehandi custome2"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/engage1.jpg" alt="Mehandi custome3"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/engage2.jpg" alt="Mehandi custome4"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/engage3.jpg" alt="Mehandi custome5"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/engage4.jpg" alt="Mehandi custome6"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/engage8.jpg" alt="Mehandi custome7"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/engage9.jpg" alt="Mehandi custome8"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/engagement1.jpg" alt="Mehandi custome9"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage1.jpg" alt="Mehandi custome10"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage10.jpg" alt="Mehandi custome11"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage2.jpg" alt="Mehandi custome12"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage3.jpg" alt="Mehandi custome13"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage4.jpg" alt="Mehandi custome14"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage6.jpg" alt="Mehandi custome15"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage7.jpg" alt="Mehandi custome16"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage8.jpg" alt="Mehandi custome17"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage9.jpg" alt="Mehandi custome18"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/marriage10.jpg" alt="Mehandi custome19"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/bridal1.jpg" alt="Mehandi custome20"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/bridal11.jpg" alt="Mehandi custome21"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/bridal12.jpg" alt="Mehandi custome22"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/bridal4.jpg" alt="Mehandi custome23"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/bridal3.jpg" alt="Mehandi custome24"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/bridal2.jpg" alt="Mehandi custome25"><h3>Mehandi</h3><p>Rate: ₹2500</p><button onclick="bookNow('Mehandi','₹2500')">Book Now</button></div>
+
+      <!-- Custom Engagement Nails customen1..customen25 -->
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/wed1.jpg" alt="Nail customen1"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail10.jpg" alt="Nail customen2"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail3.jpg" alt="Nail customen3"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail4.jpg" alt="Nail customen4"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail8.jpg" alt="Nail customen5"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail6.jpg" alt="Nail customen6"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail8.jpg" alt="Nail customen7"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail7.jpg" alt="Nail customen8"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail1.jpg" alt="Nail customen9"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail12.jpg" alt="Nail customen10"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail2.jpg" alt="Nail customen11"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail5.jpg" alt="Nail customen12"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/nail9.jpg" alt="Nail customen13"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/wd8.jpg" alt="Nail customen14"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/wed3.jpg" alt="Nail customen15"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/wed9.jpg" alt="Nail customen16"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+      <div class="card" data-category="custom" data-sub="engagement"><img src="Images/nails/wed6.jpg" alt="Nail customen17"><h3>Nail</h3><p>Rate: ₹800</p><button onclick="bookNow('Nail','₹800')">Book Now</button></div>
+
+    </div> <!-- /.gallery -->
+  </div> <!-- /.container -->
+
+<script>
+  // state
+  let currentCategory = 'simple';
+  let currentSub = 'wedding';
+
+  function bookNow(type, rate){
+    // encode params to be safe
+    const service = encodeURIComponent(type);
+    const r = encodeURIComponent(rate);
+    window.location.href = `payment.html?service=${service}&rate=${r}`;
+  }
+
+  // show only cards matching category & subcategory
+  function filterGallery(){
+    const cards = document.querySelectorAll('.gallery .card');
+    cards.forEach(c => {
+      const cat = c.getAttribute('data-category');
+      const sub = c.getAttribute('data-sub');
+      if(cat === currentCategory && sub === currentSub){
+        c.style.display = 'block';
+      } else {
+        c.style.display = 'none';
+      }
+    });
+    // smooth scroll to top of gallery on change (mobile UX)
+    const gallery = document.getElementById('gallery');
+    if(gallery) gallery.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+  // initialize
+  filterGallery();
+
+  // nav buttons
+  document.querySelectorAll('.nav-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      currentCategory = btn.getAttribute('data-category');
+      filterGallery();
+    });
+  });
+
+  // subcategory buttons
+  document.querySelectorAll('.sub-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.sub-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      currentSub = btn.getAttribute('data-sub');
+      filterGallery();
+    });
+  });
+</script>
+</body>
+</html>

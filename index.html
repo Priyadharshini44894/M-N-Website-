@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Artistry</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221013",
+                        "primary-dark": "#e53e58",
+                        "text-light": "#1b0d10",
+                        "text-dark": "#f8f6f6"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative w-full flex flex-col items-center">
+    <header class="w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-3 sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-primary/20 dark:border-primary-dark/20">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <svg class="h-6 w-6 text-primary dark:text-primary-dark" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+                </svg>
+                <h2 class="text-xl font-bold tracking-tight">Artistry</h2>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary-dark transition-colors" href="design.html">Designs</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary-dark transition-colors" href="service.html">Services</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary-dark transition-colors" href="about.html">About</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary-dark transition-colors" href="contact.html">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a class="flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary dark:bg-primary-dark text-white text-sm font-bold tracking-wide hover:bg-opacity-90 dark:hover:bg-ocity-90 transition-colors" href="design.html">
+                    <span class="truncate">Booknow</span>
+                </a>
+                <button class="md:hidden flex items-center justify-center h-10 w-10">aap
+                    <span class="material-symbols-outlined text-3xl"><a href="design.html">menu</a></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-10 md:py-20">
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <div class="flex flex-col gap-6 text-center lg:text-left">
+                <h1 class="text-4xl md:text-5xl font-black leading-tight tracking-tighter">Artistry at Your Fingertips</h1>
+                <p class="text-base md:text-lg opacity-80">Experience bespoke Mehandi and Nail Art that tells your unique story. Crafted with passion, precision, and a touch of modern elegance.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mt-4">
+                    <a class="flex h-12 min-w-[180px] max-w-xs cursor-pointer items-center justify-center overflow-hidden rounded-lg px-5 bg-primary dark:bg-primary-dark text-white text-base font-bold tracking-wide hover:bg-opacity-90 dark:hover:bg-opacity-90 transition-colors" href="contact.html">
+                        <span class="truncate">Book Your Appointment</span>
+                    </a>
+                    <a class="flex h-12 min-w-[180px] max-w-xs cursor-pointer items-center justify-center overflow-hidden rounded-lg px-5 bg-primary/20 dark:bg-primary-dark/20 text-primary dark:text-primary-dark text-base font-bold tracking-wide hover:bg-primary/30 dark:hover:bg-primary-dark/30 transition-colors" href="design.html">
+                        <span class="truncate">View Gallery</span>
+                    </a>
+                </div>
+            </div>
+            <div class="relative h-80 lg:h-auto lg:aspect-[4/3]">
+                <div class="absolute w-[70%] h-full bg-cover bg-center rounded-xl shadow-2xl z-10" data-alt="Intricate mehandi design on a woman's hands" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC7PtC23kuvm7LsVRJ7jywWE8DmiicTv5vLo7Y5zNOvri0RZaFwS_-8eKE9w_LIDsvOcWfiaDy-Oz3r5ZfdWINU0cS4bfPUfQFO-jsIZRIL7cMdWEEKiQD1PMIA50uojHNfCn_r6looS7hOOjYduvHB8Qonfi0l619GjwNjYVzntFXZ6YyS30h9FVCxeCjCkFZl8A80W7OzXjzx2WmUTfhdGfmctRReBB8zjjsMF9gOsalXy95hoEnJHM8vpIm0ii-kFe1iV0bspp0");'></div>
+                <div class="absolute right-0 top-10 w-[60%] h-[85%] bg-cover bg-center rounded-xl shadow-lg" data-alt="Close up of beautifully manicured nails with art" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCpBbdUWABuWf6xya09uhX6x8Ox3oYRvmuzMhHVnqJk7k-AhCBguUEB8pCw2N29G-IAwClNueEu5NUy5aTmgFNqXe2ySy3rJ0mQPryjlTvx3914L53-zXh3zGZA_sL-kfWpU3D37HtXyTim-VYe7kXLP2tGC8j4Lw9QavxfsgOgdM3gi1Cw3e5MbX1W0UMTZUi8Xqs6dgwnThIyrir2cxvZ1L8g7ovu_HaXgmocgxOHVFlYxUlFPpewu3xETInX-aSHNDML92wM6Rs");'></div>
+            </div>
+        </section>
+        <section class="py-20 md:py-32">
+            <div class="text-center mb-12">
+                <h4 class="text-primary dark:text-primary-dark text-sm font-bold uppercase tracking-widest mb-2">Our Services</h4>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight">What We Offer</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="flex flex-col items-center text-center p-6 bg-background-light dark:bg-white/5 rounded-xl border border-primary/10 dark:border-primary-dark/10">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-primary/10 dark:bg-primary-dark/10 mb-4">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-dark text-3xl">spa</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Bridal Mehandi</h3>
+                    <p class="opacity-80">Exquisite and traditional henna designs to make your special day unforgettable.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-6 bg-background-light dark:bg-white/5 rounded-xl border border-primary/10 dark:border-primary-dark/10">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-primary/10 dark:bg-primary-dark/10 mb-4">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-dark text-3xl">brush</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Custom Nail Art</h3>
+                    <p class="opacity-80">From minimalist chic to bold statements, we bring your nail art vision to life.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-6 bg-background-light dark:bg-white/5 rounded-xl border border-primary/10 dark:border-primary-dark/10">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-primary/10 dark:bg-primary-dark/10 mb-4">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-dark text-3xl">celebration</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Party & Events</h3>
+                    <p class="opacity-80">Elegant designs for festivals, parties, and corporate events. Book us for any occasion.</p>
+                </div>
+            </div>
+            <div class="flex justify-center mt-12">
+                <a class="flex h-12 min-w-[180px] max-w-xs cursor-pointer items-center justify-center overflow-hidden rounded-lg px-5 bg-primary dark:bg-primary-dark text-white text-base font-bold tracking-wide hover:bg-opacity-90 dark:hover:bg-opacity-90 transition-colors" href="service.html">
+                    <span class="truncate">Explore All Services</span>
+                </a>
+            </div>
+        </section>
+        <section class="py-20 md:py-32">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1 flex flex-col gap-6">
+                    <h4 class="text-primary dark:text-primary-dark text-sm font-bold uppercase tracking-widest">About Us</h4>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Our Passion for Artistry</h2>
+                    <p class="opacity-80 leading-relaxed">Artistry was born from a deep-rooted passion for the timeless traditions of Mehandi and the expressive world of nail art. We believe that these art forms are more than just decoration; they are a celebration of culture, individuality, and life's special moments.</p>
+                    <p class="opacity-80 leading-relaxed">Our mission is to provide an exceptional and personalized experience, using only the finest natural ingredients and premium products. Each design is a collaboration, a piece of art created with love, care, and a meticulous eye for detail. We are dedicated to making you feel beautiful and confident, one intricate line and polished nail at a time.</p>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="relative aspect-[4/3] w-full">
+                        <div class="absolute top-0 left-0 h-[80%] w-[70%] rounded-xl bg-cover bg-center shadow-lg" data-alt="Artist applying henna to a client's hand." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArYlRcwhrTphH0V4jQ2jB_ggu_E7imyoocm6KkSnogMClc4XUKbxrq_J-65TDc7nmcVmeBhi8ntHUpP_lhCba8sWXw62O4Esu9rzuhQsFsbKb13aJvsVQ2qIH9-H2rWO0HTCnHxTSRPhVbNS0PBcbwhoi0X6GPbo0uJUDy4IEZwG-SQbieXbPjAeOVd0Kx-TicYBcpjw3ALzqtSNgx2kZGQ92H8bx2RO40L-iBDhU5Y6ccJ2kVlRJ1HFUMYNvEIpy2YwmgczXX-oU");'></div>
+                        <div class="absolute bottom-0 right-0 h-[80%] w-[70%] rounded-xl bg-cover bg-center shadow-2xl border-4 border-background-light dark:border-background-dark" data-alt="A palette of colorful nail polishes and art tools." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEO4jrrw4SSqvmQx7EuAGX-yl27OJVNG7i970k_9V5DNH5TW3-627MnG740YV10GsWn-S3FrspTsfNe3pQbjUNyjtqaarccXJooe2sGTj6T8ftelTvPB82FgWxodEerkaKfpATdXop3OR0L8skWn8GTrR-9SA9kkVRKcVP0xlSpnH4gTWbKDmN195XOsu0CWWbaVyakoh7_cbbcMHE-inzxh6_rdC9Lcs4An9SweMmtVe_5wkZIre0eXjdubhZRJPff3AoZWA_9_Y");'></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Explore Our Designs</h2>
+                <p class="mt-2 opacity-80">A glimpse into our portfolio of creative work.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="group relative overflow-hidden rounded-xl aspect-[3/4] col-span-2 md:col-span-2">
+                    <div class="bg-cover bg-center absolute inset-0 transition-transform duration-500 ease-in-out group-hover:scale-110" data-alt="Intricate mehandi design on a woman's hands" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA97RJTjay-_alNt577GO10Z67yt0WsIjyIw6A36cMICCCuzlbN8cNpHE43cDQnJTQqDdlp0PHFNxBfijAhhk9YVgP1iEcyFBtES4WD1V0jtye9npBejDR916dMf7_ZastkTAbXkMeJRWbb9tIpLPur6u45Imxu1SrjXFXbS27aM2vtdcHBzpY2i6bXZhWIOy09BiXrkwhKNKfLO_Nm0TCykT1_boftZuuCzMPyPr4FcQkEriyv7uF0jDmiXItUY50pZZzmESNEZag");'></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <p class="absolute bottom-4 left-4 text-white text-lg font-bold">Bridal Mehandi</p>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl aspect-[3/4]">
+                    <div class="bg-cover bg-center absolute inset-0 transition-transform duration-500 ease-in-out group-hover:scale-110" data-alt="Modern geometric nail art in pastel colors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEO4jrrw4SSqvmQx7EuAGX-yl27OJVNG7i970k_9V5DNH5TW3-627MnG740YV10GsWn-S3FrspTsfNe3pQbjUNyjtqaarccXJooe2sGTj6T8ftelTvPB82FgWxodEerkaKfpATdXop3OR0L8skWn8GTrR-9SA9kkVRKcVP0xlSpnH4gTWbKDmN195XOsu0CWWbaVyakoh7_cbbcMHE-inzxh6_rdC9Lcs4An9SweMmtVe_5wkZIre0eXjdubhZRJPff3AoZWA_9_Y");'></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <p class="absolute bottom-4 left-4 text-white text-lg font-bold">Modern Nail Art</p>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl aspect-[3/4]">
+                    <div class="bg-cover bg-center absolute inset-0 transition-transform duration-500 ease-in-out group-hover:scale-110" data-alt="Elegant arabic henna design on a hand" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArYlRcwhrTphH0V4jQ2jB_ggu_E7imyoocm6KkSnogMClc4XUKbxrq_J-65TDc7nmcVmeBhi8ntHUpP_lhCba8sWXw62O4Esu9rzuhQsFsbKb13aJvsVQ2qIH9-H2rWO0HTCnHxTSRPhVbNS0PBcbwhoi0X6GPbo0uJUDy4IEZwG-SQbieXbPjAeOVd0Kx-TicYBcpjw3ALzqtSNgx2kZGQ92H8bx2RO40L-iBDhU5Y6ccJ2kVlRJ1HFUMYNvEIpy2YwmgczXX-oU");'></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <p class="absolute bottom-4 left-4 text-white text-lg font-bold">Arabic Designs</p>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl aspect-[3/4]">
+                    <div class="bg-cover bg-center absolute inset-0 transition-transform duration-500 ease-in-out group-hover:scale-110" data-alt="Minimalist nail art with a single delicate line" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAYakRnfWZLcU--UeVRVih6Zmh8_qGFrz4euo4OEXgEy3jNxt0FBxhd898hGYUn9S5jwqXkzWs2uNqvXqEx5ez4oTff-kzoBTnrDWQeFkBXzZrN6nS7U_vwoO-L56EQtxCCveL74gPdE9cj_kLgv9emG4qUltxDX8iRz5FubDDf852F_k74fJY5l32M3Ddcsva5JXT2x3dub-TrWA_0jym45w205v5Mb9UHR35HB0syrZvZkgW8yh_KEdPJp1yRbfHz1M5VYMJMqbQ");'></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <p class="absolute bottom-4 left-4 text-white text-lg font-bold">Minimalist Nails</p>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl aspect-[3/4]">
+                    <div class="bg-cover bg-center absolute inset-0 transition-transform duration-500 ease-in-out group-hover:scale-110" data-alt="Close-up of a detailed henna pattern on a bride's palm" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7ObvIKUtioqUKw498OQFb69dWCrNPif_nStdLeGyM_xuIEcBeoga2KXv_1k7Ur4cGWrOFiZTz4-9_c8Zv1MANhoo9PaGEQs4QEnhTEK_U_abU_Kw1MVodH9DUWDhpRzhi8kkJfbOVKg6-q18kfucT9Lg0E55KUFisU21INZe3mKDt6hUy_lKa1Iz1XpgQmHrxygpnFPni07ZOH2msiA4TjmOykxJsMtEZ3vx_168UxL2D-isFuq5tcsNAe0dk-x5hUNUrTBj6yhE");'></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <p class="absolute bottom-4 left-4 text-white text-lg font-bold">Intricate Henna</p>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl aspect-[3/4] col-span-2 md:col-span-2">
+                    <div class="bg-cover bg-center absolute inset-0 transition-transform duration-500 ease-in-out group-hover:scale-110" data-alt="A hand showing a fresh gel manicure with glossy finish" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAiXkrFk7O9reT_2odLiYZ8xVTxm0ULLai3PMSCtZ6gkU0tMs6pQ5sSEB288pBViyO8GbOIYG6s6CaHT2msZ2eJ7INy-IGwqWOuPBtYOWdShypI5Yn1GzU6e0lkuuWcViLD_1KgTYTajzP1X6IPQKg_wPXv02IEHbNWx-IhVDLNefmY29nw9yhLobJJ5R9Inzle3hT79ovLCZZ4jWbU5mmZTdbkLnTBEzMQ0yZ5IoTJtP9Lal4Xwa4Z5rX8GEO2pdp2X4Me2bnI2Dw");'></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <p class="absolute bottom-4 left-4 text-white text-lg font-bold">Gel Manicures</p>
+                </div>
+            </div>
+            <div class="flex justify-center mt-12">
+                <a class="flex h-12 min-w-[180px] max-w-xs cursor-pointer items-center justify-center overflow-hidden rounded-lg px-5 bg-primary/20 dark:bg-primary-dark/20 text-primary dark:text-primary-dark text-base font-bold tracking-wide hover:bg-primary/30 dark:hover:bg-primary-dark/30 transition-colors" href="#">
+                    <span class="truncate">View Full Gallery</span>
+                </a>
+            </div>
+        </section>
+        <section class="py-20 md:py-32">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Words From Our Clients</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-background-light dark:bg-white/5 rounded-xl border border-primary/10 dark:border-primary-dark/10 space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span>
+                    </div>
+                    <blockquote class="italic opacity-90">"The most beautiful bridal mehandi I could have ever dreamed of. The attention to detail was absolutely incredible. Highly recommended!"</blockquote>
+                    <p class="font-bold">Priya . S</p>
+                </div>
+                <div class="p-6 bg-background-light dark:bg-white/5 rounded-xl border border-primary/10 dark:border-primary-dark/10 space-y-4 md:transform md:scale-105 md:shadow-xl">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span>
+                    </div>
+                    <blockquote class="italic opacity-90">"I'm obsessed with my nail art! She listened to my idea and created something even better. Such a talented and professional artist."</blockquote>
+                    <p class="font-bold">- Aisha K.</p>
+                </div>
+                <div class="p-6 bg-background-light dark:bg-white/5 rounded-xl border border-primary/10 dark:border-primary-dark/10 space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span><span class="material-symbols-outlined text-primary dark:text-primary-dark">star</span>
+                    </div>
+                    <blockquote class="italic opacity-90">"Booked for a girls' night party and everyone loved their henna. The designs were modern and beautiful. Made the event so special."</blockquote>
+                    <p class="font-bold">- Megan L.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="fixed bottom-6 right-6 z-50">
+        <a class="w-16 h-16 bg-primary dark:bg-primary-dark rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition-transform" href="contact.html">
+            <span class="material-symbols-outlined text-white text-3xl">chat_bubble</span>
+        </a>
+    </div>
+    <footer class="w-full border-t border-primary/20 dark:border-primary-dark/20 mt-10">
+        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <svg class="h-6 w-6 text-primary dark:text-primary-dark" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+                    </svg>
+                    <h2 class="text-xl font-bold tracking-tight">Artistry</h2>
+                </div>
+                <nav class="flex flex-wrap justify-center gap-6 md:gap-8">
+                    <a class="text-sm font-medium hover:text-primary dark:hover:text-primary-dark transition-colors" href="index.html">Designs</a>
+                    <a class="text-sm font-medium hover:text-primary dark:hover:text-primary-dark transition-colors" href="service.html">Services</a>
+                    <a class="text-sm font-medium hover:text-primary dark:hover:text-primary-dark transition-colors" href="about.html">About</a>
+                    <a class="text-sm font-medium hover:text-primary dark:hover:text-primary-dark transition-colors" href="contact.html">Contact</a>
+                </nav>
+                <div class="flex gap-4">
+                    <a class="text-text-light/70 dark:text-text-dark/70 hover:text-primary dark:hover:text-primary-dark transition-colors" href="service.html">
+                        <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                    </a>
+                    <a class="text-text-light/70 dark:text-text-dark/70 hover:text-primary dark:hover:text-primary-dark transition-colors" href="service.html">
+                        <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="text-center text-sm opacity-60 mt-8 pt-8 border-t border-primary/10 dark:border-primary-dark/10">
+                <p>© 2024 Artistry. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>

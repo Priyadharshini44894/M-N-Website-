@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artistry</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #e2dae5;
+        }
+
+        .header {
+            background: hsla(0, 93%, 43%, 0.904);
+            color: rgb(255, 255, 255);
+            padding: 25px 0;
+            text-align: center;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .logo {
+            width: 140px;
+            display: block;
+            margin: 10px auto;
+        }
+
+        .about {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            animation: fadeIn 1s ease;
+        }
+
+        h2 {
+            color: #f41710;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #010000;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .section-box {
+            background: #ffe4ec;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 25px;
+            border-left: 5px solid #181419;
+        }
+
+        /* Reviews */
+        .review {
+            background: #fff0f5;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border-left: 4px solid #140d10;
+        }
+
+        .review .name {
+            font-weight: bold;
+            color: #08070acc;
+        }
+
+        .stars {
+            color: gold;
+            margin-bottom: 8px;
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            color: white;
+            text-decoration: none;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            z-index: 999;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #2b1c35;
+            color: white;
+            margin-top: 40px;
+            font-size: 15px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        Mehendi & Nail Art Studio
+        <img src="./Images/id2.jpeg" class="logo" alt="Studio Logo" width="auto-fit">
+    </div>
+
+    <div class="about">
+
+        <h2>About Our Studio</h2>
+        <p>
+            Welcome to <b>Mehendi & Nail Art Studio - Chennai</b>, where beauty meets creativity!  
+            We specialize in <b>Bridal Mehendi, Arabic Designs, Custom Nail Extensions, Gel Polish</b>,  
+            and premium beauty artistry.
+        </p>
+
+        <p>
+            With 5+ years of professional experience, we create stunning, long-lasting mehendi and nail designs  
+            with hygienic tools and premium products.
+        </p>
+
+        <!-- Gallery -->
+        <h2>Our Work</h2>
+        <div class="gallery">
+            <img src="mehendi1.jpg" alt="">
+            <img src="mehendi2.jpg" alt="">
+            <img src="nail1.jpg" alt="">
+            <img src="nail2.jpg" alt="">
+        </div>
+
+        <!-- Location -->
+        <div class="section-box">
+            <h2> Our Location</h2>
+            <p><b>City:</b> Chennai, Tamil Nadu</p>
+            <p><b>Areas Covered:</b> Anna Nagar, T. Nagar, Velachery, Porur, Tambaram & more</p>
+            <p><b>Timings:</b> 10 AM - 9 PM</p>
+
+            <iframe 
+                src="https://www.google.com/maps?q=chennai&output=embed"
+                width="100%" height="250"
+                style="border:0; border-radius:12px; margin-top:10px;">
+            </iframe>
+        </div>
+
+        <!-- Reviews -->
+        <h2 style="margin-top: 30px;">⭐ Client Reviews</h2>
+
+        <div class="review">
+            <div class="name">Aishwarya</div>
+            <div class="stars">★★★★★</div>
+            Loved the bridal mehendi! So neat and detailed. The color came out beautifully.
+        </div>
+
+        <div class="review">
+            <div class="name">Harini</div>
+            <div class="stars">★★★★☆</div>
+            The nail extensions were perfect and lasted long. Very professional setup!
+        </div>
+
+        <div class="review">
+            <div class="name">Meera</div>
+            <div class="stars">★★★★☆</div>
+            Soft spoken and talented artist. Highly recommended for special occasions.
+        </div>
+
+        <!-- Contact -->
+        <div class="section-box">
+            <h2>Contact Us</h2>
+            <p><b>Phone:</b> 9876543210</p>
+            <p><b>Email:</b> mehendinailstudio@gmail.com</p>
+
+            <a href="contact.html"
+               style="background:#25D366;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;font-size:18px;font-weight:600;">
+                Book on WhatsApp
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919876543210?text=Hi!%20I%20have%20a%20query%20regarding%20Mehendi%20or%20Nail%20Art"
+       class="whatsapp-float"></a>
+
+    <footer>
+        © 2025 Mehendi & Nail Art Studio — All Rights Reserved
+    </footer>
+
+</body>
+</html>

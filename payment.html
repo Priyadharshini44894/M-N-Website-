@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Artistry Payment</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff5f6;
+        color: #333;
+    }
+
+    header {
+        background: #c10020;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .container {
+        max-width: 600px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+    }
+
+    h2 { color: #c10020; margin-bottom: 15px; }
+
+    .summary-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        font-size: 16px;
+    }
+
+    .btn {
+        width: 100%;
+        background: #c10020;
+        color: white;
+        border: none;
+        padding: 12px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 10px;
+        margin-top: 15px;
+        cursor: pointer;
+    }
+
+    .btn:hover { background: #a00019; }
+
+    .hidden { display: none; }
+
+    /* Image preview */
+    .img-box {
+        width: 100%;
+        text-align: center;
+        margin: 15px 0;
+    }
+
+    .img-box img {
+        width: 100%;
+        max-width: 250px;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    label { font-weight: bold; margin-top: 10px; display: block; }
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+    .success-box {
+        padding: 20px;
+        background: #dfffe1;
+        border-left: 5px solid green;
+        border-radius: 10px;
+        font-size: 18px;
+        display: none;
+    }
+</style>
+</head>
+
+<body>
+
+<header>Artistry Order Payment</header>
+
+<div class="container">
+
+    <!-- PAGE 1: ORDER SUMMARY -->
+    <div class="card" id="pageSummary">
+        <h2>Order Summary</h2>
+
+
+        <div class="summary-item"><span>Design Type:</span> <span id="typeText"></span></div>
+        <div class="summary-item"><span>Image:</span> <span id="imgText"></span></div>
+        <div class="summary-item"><span>Base Price:</span> <span id="priceText"></span></div>
+        <div class="summary-item"><span>Customization:</span> <span id="customText"></span></div>
+
+        <hr>
+
+        <div class="summary-item" style="font-size:18px;font-weight:bold;">
+            <span>Total:</span> <span id="totalText"></span>
+        </div>
+
+        <button class="btn" onclick="goToPayment()">Proceed to Pay</button>
+    </div>
+
+    <!-- PAGE 2: PAYMENT OPTIONS -->
+    <div class="card hidden" id="pagePayment">
+        <h2>Select Payment Method</h2>
+        <button class="btn" onclick="goToForm('UPI Payment')">UPI Payment</button>
+        <button class="btn" onclick="goToForm('Cash on Service')">Cash on Service</button>
+    </div>
+
+    <!-- PAGE 3: CUSTOMER DETAILS -->
+    <div class="card hidden" id="pageForm">
+        <h2>Your Details</h2>
+
+        <label>Name</label>
+        <input id="custName" type="text">
+
+        <label>Address</label>
+        <textarea id="custAddress" rows="3"></textarea>
+
+        <label>Phone</label>
+        <input id="custPhone" type="text">
+
+        <button class="btn" onclick="finishOrder()">Confirm Order</button>
+    </div>
+
+    <!-- PAGE 4: SUCCESS -->
+    <div id="successBox" class="success-box">
+         Your order has been saved!.  
+        We will contact you soon.
+    </div>
+
+</div>
+
+<script>
+let params = new URLSearchParams(window.location.search);
+
+let designType = params.get("type");
+let imgName = params.get("img");
+let price = parseInt(params.get("price"));
+let customization = params.get("custom") === "yes" ? 150 : 0;
+
+let total = price + customization;
+
+// SET VALUES
+document.getElementById("typeText").innerText = designType;
+document.getElementById("imgText").innerText = imgName;
+document.getElementById("priceText").innerText = "₹" + price;
+document.getElementById("customText").innerText = "₹" + customization;
+document.getElementById("totalText").innerText = "₹" + total;
+
+// IMAGE PREVIEW (auto loads from your design folder)
+document.getElementById("previewImg").src = "designs/" + imgName;
+
+// PAGE SWITCHING
+function goToPayment() {
+    document.getElementById("pageSummary").classList.add("hidden");
+    document.getElementById("pagePayment").classList.remove("hidden");
+}
+
+let paymentMode = "";
+
+function goToForm(mode) {
+    paymentMode = mode;
+    document.getElementById("pagePayment").classList.add("hidden");
+    document.getElementById("pageForm").classList.remove("hidden");
+}
+
+function finishOrder() {
+    document.getElementById("pageForm").classList.add("hidden");
+    document.getElementById("successBox").style.display = "block";
+}
+</script>
+
+</body>
+</html>
